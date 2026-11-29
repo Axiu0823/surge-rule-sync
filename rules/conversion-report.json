@@ -812,10 +812,10 @@
         "DOMAIN": 257,
         "DOMAIN-SUFFIX": 1411
       },
-      "source_sha256": "72693fa709dad66fdcb8ff1e24b51665b477fa67f1f6cb48fe1f08f9529ba176",
+      "source_sha256": "ab120d7a65208dffee254dfa0be756cd88c4d5350a6b964b4bb2f6a61e453008",
       "surge": {
         "file": "surge/GeoSite-Apple.list",
-        "sha256": "2d9bac31a4bf00f80ccf665ade26ebb0baa0305b47bd51a1992a46a87a8195f9"
+        "sha256": "eb05223f34350d00bf3293b237abbbc92db2325c3b008b4faa9d8118f8b83d9b"
       }
     },
     {
@@ -827,10 +827,10 @@
         "DOMAIN": 2,
         "DOMAIN-SUFFIX": 182
       },
-      "source_sha256": "fdfdeb9f6980d536d8c5a850986251c17dd863a3bbcdeb50b95f8187277cf3f7",
+      "source_sha256": "b04405aac4901bf38113fb9e46819ee32ff96ce3ff24550c639819832129f025",
       "surge": {
         "file": "surge/GeoSite-Category-Games-CN.list",
-        "sha256": "a3fe15cd35b4497e4ee7a57c259a380e8f2045e3861f9a4778218e42a59b9652"
+        "sha256": "ef3b28e5ac9e3925a0e6681255b364150aecde2503d731293b62b19268e51ca8"
       }
     },
     {
@@ -842,10 +842,10 @@
         "DOMAIN": 159,
         "DOMAIN-SUFFIX": 750
       },
-      "source_sha256": "b4157d9c4abd972b4f9fbbc73ec23d6f7f009914da0f8c58c166bd9746cb45fd",
+      "source_sha256": "2e92647626d18be6965508ff7589b2b6b58c5c49234ea4f6527d73d5fac9447f",
       "surge": {
         "file": "surge/GeoSite-Category-Ads-All.list",
-        "sha256": "d25dd9ff2905d8baef89263ebbe24b857a7a126379e01a7148c27729c6cf3c8d"
+        "sha256": "301529d78b2d8532d33d09b6710a3d8b1dc82adae6801eb322b3af3cf14306c9"
       }
     },
     {
