@@ -528,7 +528,7 @@
         "DOMAIN-SUFFIX": 1420
       },
       "file": "GeoSite-Apple.list",
-      "sha256": "38232ce3c7432bf0e8eaf8ba6d366d355e144cf862ab4b964e62dbcfbe867f44"
+      "sha256": "6e5d5951e565ca8dd09ed17dfa84155d16fbaad1012be9ca95c9d22bbe482444"
     },
     {
       "id": "geosite-category-games-cn",
@@ -540,7 +540,7 @@
         "DOMAIN-SUFFIX": 195
       },
       "file": "GeoSite-Category-Games-CN.list",
-      "sha256": "8ef194900cd24e5ac862cc1ffdd9b1a9972d68aa1d7ffcb3ebd86bc0896a810f"
+      "sha256": "29a0fa7e0aa6835eb97d82367e1eb87c8d98568f1efe94c6dbc1e7ef04c873f3"
     },
     {
       "id": "geosite-category-ads-all",
@@ -552,7 +552,7 @@
         "DOMAIN-SUFFIX": 750
       },
       "file": "GeoSite-Category-Ads-All.list",
-      "sha256": "79662625e88d9eadc18513663fce8b903f4c76bdab329a46c24010f59c310354"
+      "sha256": "dc1f8a71b374963becba4192c0efc1a227ded49fd36773139abae7d081736cdd"
     },
     {
       "id": "geosite-gfw",
@@ -569,13 +569,13 @@
       "id": "geosite-geolocation-not-cn",
       "name": "GeoSite Geolocation Not CN",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.list",
-      "source_rule_count": 27247,
+      "source_rule_count": 27250,
       "rule_types": {
         "DOMAIN": 772,
-        "DOMAIN-SUFFIX": 26475
+        "DOMAIN-SUFFIX": 26478
       },
       "file": "GeoSite-Geolocation-Not-CN.list",
-      "sha256": "d147e1e5c29553048a417f743e8e2d8ff20f6950ad6b4cfbc917dd8bd29d17d7"
+      "sha256": "732e999df31182fbcfbb3799090d252460738c8aece668de0e875b816cb93f16"
     },
     {
       "id": "geosite-cn",

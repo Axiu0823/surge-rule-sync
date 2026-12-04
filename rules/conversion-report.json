@@ -812,10 +812,10 @@
         "DOMAIN": 253,
         "DOMAIN-SUFFIX": 1420
       },
-      "source_sha256": "596a68f208e2e0227536fce92b47b6acd753a6fc44885f1873540f7a6b81cb93",
+      "source_sha256": "6a298a49dabbaa4390ae5212cb5297b4bb9dcf76b185ccb0d2919fdf4f41b2dc",
       "surge": {
         "file": "surge/GeoSite-Apple.list",
-        "sha256": "38232ce3c7432bf0e8eaf8ba6d366d355e144cf862ab4b964e62dbcfbe867f44"
+        "sha256": "6e5d5951e565ca8dd09ed17dfa84155d16fbaad1012be9ca95c9d22bbe482444"
       }
     },
     {
@@ -827,10 +827,10 @@
         "DOMAIN": 2,
         "DOMAIN-SUFFIX": 195
       },
-      "source_sha256": "e76ba375e0fcc86709eec664592a8f7db36847a0f8ca2acc6b0b1fd6509310d6",
+      "source_sha256": "6f442c8d93d6b9e7f257d372e1c58e43762b9d24828f4ef9330522293f783404",
       "surge": {
         "file": "surge/GeoSite-Category-Games-CN.list",
-        "sha256": "8ef194900cd24e5ac862cc1ffdd9b1a9972d68aa1d7ffcb3ebd86bc0896a810f"
+        "sha256": "29a0fa7e0aa6835eb97d82367e1eb87c8d98568f1efe94c6dbc1e7ef04c873f3"
       }
     },
     {
@@ -842,10 +842,10 @@
         "DOMAIN": 159,
         "DOMAIN-SUFFIX": 750
       },
-      "source_sha256": "2ba29eb8f66426f394d75393e56e0ad330a5804612faad4713eeea109503c081",
+      "source_sha256": "15462c13980690b834c357635ee4c054ab1e8746ca2a208a683919d7ba6ee95b",
       "surge": {
         "file": "surge/GeoSite-Category-Ads-All.list",
-        "sha256": "79662625e88d9eadc18513663fce8b903f4c76bdab329a46c24010f59c310354"
+        "sha256": "dc1f8a71b374963becba4192c0efc1a227ded49fd36773139abae7d081736cdd"
       }
     },
     {
@@ -866,15 +866,15 @@
       "id": "geosite-geolocation-not-cn",
       "name": "GeoSite Geolocation Not CN",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.list",
-      "source_rule_count": 27247,
+      "source_rule_count": 27250,
       "rule_types": {
         "DOMAIN": 772,
-        "DOMAIN-SUFFIX": 26475
+        "DOMAIN-SUFFIX": 26478
       },
-      "source_sha256": "83f727fc625f8f5e0c9c94b1b2167b9900816fa63881f355877df4b6a6b07db1",
+      "source_sha256": "a6839ac4533368bd9e1a25b65505250e0f2365cd0234d383f31d346519928603",
       "surge": {
         "file": "surge/GeoSite-Geolocation-Not-CN.list",
-        "sha256": "d147e1e5c29553048a417f743e8e2d8ff20f6950ad6b4cfbc917dd8bd29d17d7"
+        "sha256": "732e999df31182fbcfbb3799090d252460738c8aece668de0e875b816cb93f16"
       }
     },
     {
