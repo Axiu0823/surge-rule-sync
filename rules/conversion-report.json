@@ -812,10 +812,10 @@
         "DOMAIN": 253,
         "DOMAIN-SUFFIX": 1420
       },
-      "source_sha256": "6a298a49dabbaa4390ae5212cb5297b4bb9dcf76b185ccb0d2919fdf4f41b2dc",
+      "source_sha256": "3116cff11dff211633566a14dee9deceb9b0e8fb59bd8780cbe3a1d82d1727a4",
       "surge": {
         "file": "surge/GeoSite-Apple.list",
-        "sha256": "6e5d5951e565ca8dd09ed17dfa84155d16fbaad1012be9ca95c9d22bbe482444"
+        "sha256": "60db0f23ab2f71a9eaf06452b4ccfee85ce059a71998a16f9054f6d32fbe3c28"
       }
     },
     {
@@ -827,10 +827,10 @@
         "DOMAIN": 2,
         "DOMAIN-SUFFIX": 195
       },
-      "source_sha256": "6f442c8d93d6b9e7f257d372e1c58e43762b9d24828f4ef9330522293f783404",
+      "source_sha256": "88048409e73c6a3792539abf5cf58e19e5b433689c495ecda2a6cf8d809e93de",
       "surge": {
         "file": "surge/GeoSite-Category-Games-CN.list",
-        "sha256": "29a0fa7e0aa6835eb97d82367e1eb87c8d98568f1efe94c6dbc1e7ef04c873f3"
+        "sha256": "c9d0e6dfb7f56df869cca828152320063b28d768dc1a0b57425dc1525b38f9a5"
       }
     },
     {
@@ -842,39 +842,39 @@
         "DOMAIN": 159,
         "DOMAIN-SUFFIX": 750
       },
-      "source_sha256": "15462c13980690b834c357635ee4c054ab1e8746ca2a208a683919d7ba6ee95b",
+      "source_sha256": "afc4f8be408883b9298ba1bfb9f9a5e4f97d84b8081d1a3f8206df4431ba2ad7",
       "surge": {
         "file": "surge/GeoSite-Category-Ads-All.list",
-        "sha256": "dc1f8a71b374963becba4192c0efc1a227ded49fd36773139abae7d081736cdd"
+        "sha256": "2206308bf5ec7dba6125dcb727e843e05d997e45ea6ee8378885884141cfdec2"
       }
     },
     {
       "id": "geosite-gfw",
       "name": "GeoSite GFW",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gfw.list",
-      "source_rule_count": 4465,
+      "source_rule_count": 4468,
       "rule_types": {
-        "DOMAIN-SUFFIX": 4465
+        "DOMAIN-SUFFIX": 4468
       },
-      "source_sha256": "2928f5ba53130b9cc509e12354c6b8341a5c47edb72a60cf9b46cdcbff85b889",
+      "source_sha256": "ffe9b89a343330d1fc1814a2c4fc34e83eb1a5bb012304c0726fdff1494e64ff",
       "surge": {
         "file": "surge/GeoSite-GFW.list",
-        "sha256": "22dd54b89c50e03c7a7fe4b4a069ba94e9708ee02b07ef70e4acd8d3452efb12"
+        "sha256": "b53dbd1d5982c02499ff7f1d042102f6e2053f27a4df8f38b11fdd4c72765bde"
       }
     },
     {
       "id": "geosite-geolocation-not-cn",
       "name": "GeoSite Geolocation Not CN",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.list",
-      "source_rule_count": 27250,
+      "source_rule_count": 27253,
       "rule_types": {
         "DOMAIN": 772,
-        "DOMAIN-SUFFIX": 26478
+        "DOMAIN-SUFFIX": 26481
       },
-      "source_sha256": "a6839ac4533368bd9e1a25b65505250e0f2365cd0234d383f31d346519928603",
+      "source_sha256": "c17f1345570b1815bc2a9fb12aac8850426683d580075de96b4ab6919ef597bc",
       "surge": {
         "file": "surge/GeoSite-Geolocation-Not-CN.list",
-        "sha256": "732e999df31182fbcfbb3799090d252460738c8aece668de0e875b816cb93f16"
+        "sha256": "6dd175941c3d9603e2794f8ad930de3d0c77a8c07b352872a371f3750d48ab28"
       }
     },
     {
