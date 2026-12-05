@@ -43,3 +43,8 @@ payload:
   - "DOMAIN-SUFFIX,apple-dns.net"
   - "DOMAIN-SUFFIX,apple.news"
   - "DOMAIN-SUFFIX,appsto.re"
+  - "USER-AGENT,AppleTV*"
+  - "USER-AGENT,AppleNews*"
+  - "USER-AGENT,com.apple.tv*"
+  - "USER-AGENT,com.apple.news*"
+  - "USER-AGENT,com.apple.trustd*"
