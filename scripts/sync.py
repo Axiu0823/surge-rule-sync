@@ -35,6 +35,11 @@ LEAF_RULES = {
 LOGICAL_RULES = {"AND", "OR", "NOT"}
 NO_RESOLVE_RULES = {"IP-CIDR", "IP-CIDR6", "GEOIP", "IP-ASN"}
 CLASH_NAME_MAP = {"DEST-PORT": "DST-PORT"}
+# mihomo removed User-Agent matching: a Clash classical provider containing
+# USER-AGENT lines logs "unsupported rule type" per line and silently skips them,
+# so the match can never fire. Surge keeps native UA support, therefore the drop
+# applies to the Clash output only.
+CLASH_DROPPED_RULES = {"USER-AGENT"}
 
 
 @dataclass(frozen=True)
@@ -220,6 +225,13 @@ def serialize(rule: Rule, target: str) -> str:
     return ",".join((kind, *rule.args))
 
 
+def clash_expressible(rule: Rule) -> bool:
+    """False when mihomo cannot evaluate the rule, including inside logical rules."""
+    if rule.children:
+        return all(clash_expressible(child) for child in rule.children)
+    return rule.kind not in CLASH_DROPPED_RULES
+
+
 def source_stem(source: dict[str, Any]) -> str:
     if output_name := source.get("output_name"):
         if not isinstance(output_name, str) or not output_name.strip():
@@ -261,7 +273,14 @@ def render_surge(item: dict[str, Any], rules: list[Rule], comments: list[str]) -
     return "\n".join(lines).rstrip() + "\n"
 
 
-def render_clash(item: dict[str, Any], rules: list[Rule], comments: list[str]) -> str:
+def render_clash(item: dict[str, Any], rules: list[Rule], comments: list[str]) -> tuple[str, Counter[str]]:
+    kept: list[Rule] = []
+    dropped: Counter[str] = Counter()
+    for rule in rules:
+        if clash_expressible(rule):
+            kept.append(rule)
+        else:
+            dropped[rule.kind] += 1
     lines = [
         f"# {item['name']}",
         f"# Source: {item['url']}",
@@ -269,8 +288,8 @@ def render_clash(item: dict[str, Any], rules: list[Rule], comments: list[str]) -
         "payload:",
     ]
     lines.extend(f"  {comment}" for comment in comments)
-    lines.extend("  - " + json.dumps(serialize(rule, "clash"), ensure_ascii=False) for rule in rules)
-    return "\n".join(lines).rstrip() + "\n"
+    lines.extend("  - " + json.dumps(serialize(rule, "clash"), ensure_ascii=False) for rule in kept)
+    return "\n".join(lines).rstrip() + "\n", dropped
 
 
 def write_if_changed(path: Path, content: str) -> None:
@@ -380,7 +399,8 @@ def main() -> int:
         item, body, rules, comments, types = result_by_id[source["id"]]
         stem = source_stem(item)
         surge_name, clash_name = stem + ".list", stem + ".yaml"
-        surge, clash = render_surge(item, rules, comments), render_clash(item, rules, comments)
+        surge = render_surge(item, rules, comments)
+        clash, clash_dropped = render_clash(item, rules, comments)
         common = {
             "id": item["id"],
             "name": item["name"],
@@ -399,8 +419,18 @@ def main() -> int:
             record["surge"] = {"file": f"surge/{surge_name}", "sha256": digest(surge)}
         if "clash" in targets:
             clash_files[clash_name] = clash
-            clash_records.append({**common, "file": clash_name, "sha256": digest(clash)})
-            record["clash"] = {"file": f"clash/{clash_name}", "sha256": digest(clash)}
+            clash_common = {
+                **common,
+                "clash_rule_count": len(rules) - sum(clash_dropped.values()),
+                "clash_dropped_rule_types": dict(sorted(clash_dropped.items())),
+            }
+            clash_records.append({**clash_common, "file": clash_name, "sha256": digest(clash)})
+            record["clash"] = {
+                "file": f"clash/{clash_name}",
+                "sha256": digest(clash),
+                "clash_rule_count": clash_common["clash_rule_count"],
+                "clash_dropped_rule_types": clash_common["clash_dropped_rule_types"],
+            }
         report_sources.append(record)
 
     surge_manifest = json.dumps({"format": "surge-rule-set", "sources": surge_records}, ensure_ascii=False, indent=2) + "\n"
@@ -408,7 +438,11 @@ def main() -> int:
     report = json.dumps({
         "generator": "strict-rule-converter",
         "source_user_agent": config["user_agent"],
-        "conversion_policy": "Unknown, malformed, or non-lossless rules fail the run; no source rule is dropped.",
+        "conversion_policy": (
+            "Unknown or malformed rules fail the run; no source rule is dropped from Surge. "
+            "Clash output omits rule types mihomo cannot evaluate (USER-AGENT) instead of "
+            "emitting providers that log an unsupported-rule warning per line."
+        ),
         "sources": report_sources,
     }, ensure_ascii=False, indent=2) + "\n"
 
