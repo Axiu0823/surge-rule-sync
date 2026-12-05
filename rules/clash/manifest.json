@@ -9,8 +9,6 @@
       "rule_types": {
         "DOMAIN-SUFFIX": 3
       },
-      "clash_rule_count": 3,
-      "clash_dropped_rule_types": {},
       "file": "OKX.yaml",
       "sha256": "c1c738b5366f67a9e47e0de7934bafd7b3d9d0441cf1663079dd188b7ffa313b"
     },
@@ -25,8 +23,6 @@
         "DOMAIN-SUFFIX": 4,
         "IP-CIDR": 11
       },
-      "clash_rule_count": 17,
-      "clash_dropped_rule_types": {},
       "file": "Whatsapp.yaml",
       "sha256": "61417397f5e763bb990a0d09ce200a9589da71c29fa394e0897fd0d94d17c35e"
     },
@@ -40,8 +36,6 @@
         "DOMAIN-SUFFIX": 26,
         "IP-CIDR": 6
       },
-      "clash_rule_count": 33,
-      "clash_dropped_rule_types": {},
       "file": "Twitter.yaml",
       "sha256": "8df43f61df94cc549dbad6eed628098d771d9ec46347a80082f15d38a61cc41e"
     },
@@ -58,8 +52,6 @@
         "IP-CIDR": 6,
         "IP-CIDR6": 4
       },
-      "clash_rule_count": 40,
-      "clash_dropped_rule_types": {},
       "file": "Telegram.yaml",
       "sha256": "3f1f177f129d2ff6ada296c7d5047ab3f38fb80083809041743d0e2ba296d5d2"
     },
@@ -71,8 +63,6 @@
       "rule_types": {
         "DOMAIN-SUFFIX": 12
       },
-      "clash_rule_count": 12,
-      "clash_dropped_rule_types": {},
       "file": "Binance.yaml",
       "sha256": "89f3c23bdc182b7552f0ea56198cc2e2be5c2287b46c7805dcdfbdff7bf7d9f0"
     },
@@ -87,12 +77,8 @@
         "IP-ASN": 1,
         "USER-AGENT": 2
       },
-      "clash_rule_count": 41,
-      "clash_dropped_rule_types": {
-        "USER-AGENT": 2
-      },
       "file": "WeChat.yaml",
-      "sha256": "0d04a36dee292aff6dfd7b0489bba44c214858793b9206ae1627a02996c2b643"
+      "sha256": "7d5459a92b7a3333efd228f6a7da8f76b68392e12de7c38504f1cadef5121ee5"
     },
     {
       "id": "youtube",
@@ -107,12 +93,8 @@
         "IP-CIDR6": 1,
         "USER-AGENT": 7
       },
-      "clash_rule_count": 186,
-      "clash_dropped_rule_types": {
-        "USER-AGENT": 7
-      },
       "file": "YouTube.yaml",
-      "sha256": "ce0fa4f2474fbe751f6bd0a775f7483fc4cc1ad63c98d23c136d0dded1dde05e"
+      "sha256": "98cb551840949f57409a61a43899390155e149eb7991e00b53fbb767206aae6c"
     },
     {
       "id": "github",
@@ -123,8 +105,6 @@
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 30
       },
-      "clash_rule_count": 31,
-      "clash_dropped_rule_types": {},
       "file": "GitHub.yaml",
       "sha256": "b97e6d4475fafa73c96d8800f2802e4ddabcc4475a1a72c82dfab121496cc17b"
     },
@@ -139,8 +119,6 @@
         "DOMAIN-SUFFIX": 55,
         "IP-ASN": 2
       },
-      "clash_rule_count": 83,
-      "clash_dropped_rule_types": {},
       "file": "TikTok.yaml",
       "sha256": "53d062bc549259467cbc5dd6d2fa7828fa3da9d933f9860c995cb9b51d86bc54"
     },
@@ -156,8 +134,6 @@
         "IP-CIDR": 1,
         "IP-CIDR6": 1
       },
-      "clash_rule_count": 245,
-      "clash_dropped_rule_types": {},
       "file": "AI.yaml",
       "sha256": "fb5b9ade81967f04453f4a86239f9e68fd2f61d29657956d50e162b60c313b7d"
     },
@@ -173,8 +149,6 @@
         "IP-ASN": 1,
         "IP-CIDR": 2
       },
-      "clash_rule_count": 35,
-      "clash_dropped_rule_types": {},
       "file": "OpenAI.yaml",
       "sha256": "e3399fe2b4f703540f7a1cd73db96144656e263d55c9456bc6f794aaea38107b"
     },
@@ -187,8 +161,6 @@
         "DOMAIN": 1,
         "DOMAIN-SUFFIX": 2
       },
-      "clash_rule_count": 3,
-      "clash_dropped_rule_types": {},
       "file": "Claude.yaml",
       "sha256": "e752dce6a46e8be98cb3abf0cfe4a7856efc7b44cd7320af1a0a5804fa9a87c4"
     },
@@ -202,8 +174,6 @@
         "DOMAIN-KEYWORD": 3,
         "DOMAIN-SUFFIX": 7
       },
-      "clash_rule_count": 13,
-      "clash_dropped_rule_types": {},
       "file": "Gemini.yaml",
       "sha256": "cdc8d5b4f2a6726a75c2156743fd8eb58e2831dfd12316dda7d1de71803a7aed"
     },
@@ -217,8 +187,6 @@
         "DOMAIN-SUFFIX": 3,
         "IP-CIDR": 9
       },
-      "clash_rule_count": 18500,
-      "clash_dropped_rule_types": {},
       "file": "SpeedtestInternational.yaml",
       "sha256": "05e94dc471410db18c88b2835ac518f1d7608ed74fe85f9169f76b8b94459087"
     },
@@ -235,12 +203,8 @@
         "IP-CIDR6": 4,
         "USER-AGENT": 1
       },
-      "clash_rule_count": 1156,
-      "clash_dropped_rule_types": {
-        "USER-AGENT": 1
-      },
       "file": "Netflix.yaml",
-      "sha256": "b3a38e67a3c21acb9d771a4aa75e7af4ac8f7c7ed531139adeb2db31eb1dd8ae"
+      "sha256": "01966477fabdb7ac7f0d292bdce5f3889eb36639deda62506c931656379631d9"
     },
     {
       "id": "lan",
@@ -251,8 +215,6 @@
         "IP-CIDR": 6,
         "IP-CIDR6": 3
       },
-      "clash_rule_count": 9,
-      "clash_dropped_rule_types": {},
       "file": "LAN_SPLITTER.yaml",
       "sha256": "05b176f177b89b70b898f2854c5500181115f1dc3bb09389e85856900c8c5c1a"
     },
@@ -264,8 +226,6 @@
       "rule_types": {
         "GEOIP": 1
       },
-      "clash_rule_count": 1,
-      "clash_dropped_rule_types": {},
       "file": "REGION_SPLITTER.yaml",
       "sha256": "ae52943e97eb4ba41b16f473956599f120da5ec184788b80051978d2dc78a6c3"
     },
@@ -278,8 +238,6 @@
         "DOMAIN": 2,
         "DOMAIN-SUFFIX": 11
       },
-      "clash_rule_count": 13,
-      "clash_dropped_rule_types": {},
       "file": "DouYin.yaml",
       "sha256": "338820426d00fead16e50c5c296b2a60d9cddf6bfce78198b7033f14e12210f7"
     },
@@ -293,12 +251,8 @@
         "DOMAIN-SUFFIX": 246,
         "USER-AGENT": 1
       },
-      "clash_rule_count": 247,
-      "clash_dropped_rule_types": {
-        "USER-AGENT": 1
-      },
       "file": "PayPal.yaml",
-      "sha256": "8f9d55ea9e39f8d5031cc784741d5514e216fdaa1a3050f4b4b97c9b19b360cb"
+      "sha256": "844e39c53dbddae5910e8ba395fd667bb7a64b8b658d6b2c1c4ecbdee5ed9fa5"
     },
     {
       "id": "direct",
@@ -309,8 +263,6 @@
         "AND": 1,
         "DOMAIN-SUFFIX": 12
       },
-      "clash_rule_count": 13,
-      "clash_dropped_rule_types": {},
       "file": "Direct.yaml",
       "sha256": "563f5d3460909da1d99cc6833135f0156ce43079a51a6e4020c207b8a1e5b1cf"
     },
@@ -324,8 +276,6 @@
         "DOMAIN": 1,
         "DOMAIN-SUFFIX": 2
       },
-      "clash_rule_count": 4,
-      "clash_dropped_rule_types": {},
       "file": "Proxy.yaml",
       "sha256": "7a121c9095cf413b843a3ba33609e8dfb9f0b5453d5e743fbf4ffda935a99670"
     },
@@ -340,8 +290,6 @@
         "DOMAIN-SUFFIX": 524,
         "IP-CIDR": 46
       },
-      "clash_rule_count": 583,
-      "clash_dropped_rule_types": {},
       "file": "Game.yaml",
       "sha256": "d0d25453b7e9dc00c09e57503a9a3652f36b18f77bf5cc6724509a2b95862ff9"
     },
@@ -353,8 +301,6 @@
       "rule_types": {
         "DOMAIN": 11
       },
-      "clash_rule_count": 11,
-      "clash_dropped_rule_types": {},
       "file": "ESET_China.yaml",
       "sha256": "d8463e098f7ba3e1b5d628085d8b14f079f95cf161adec2e92ee7e34f497f972"
     },
@@ -367,8 +313,6 @@
         "DOMAIN-SUFFIX": 148,
         "IP-CIDR": 9
       },
-      "clash_rule_count": 157,
-      "clash_dropped_rule_types": {},
       "file": "XiaoMi.yaml",
       "sha256": "a88649c5895ee5f2a0db5df409db237df324d6df129be7d9921ddde0d89279de"
     },
@@ -385,12 +329,8 @@
         "IP-CIDR6": 3,
         "USER-AGENT": 23
       },
-      "clash_rule_count": 1842,
-      "clash_dropped_rule_types": {
-        "USER-AGENT": 23
-      },
       "file": "Apple.yaml",
-      "sha256": "3c56a566f2582de5090832d12a9cde4fc0fa1f234ee94a62d2d2962f9f68c36d"
+      "sha256": "fadf8a5650b66b4f86dc8ee6912d57106057c01f4e4da3726053db6764bc42a2"
     },
     {
       "id": "appstore",
@@ -400,8 +340,6 @@
       "rule_types": {
         "DOMAIN": 2
       },
-      "clash_rule_count": 2,
-      "clash_dropped_rule_types": {},
       "file": "AppStore.yaml",
       "sha256": "d6a97189326f0319ff34b770924c5122cd65d5c28b23d055ebc3c0c247e67faf"
     },
@@ -413,8 +351,6 @@
       "rule_types": {
         "DOMAIN-SUFFIX": 40
       },
-      "clash_rule_count": 40,
-      "clash_dropped_rule_types": {},
       "file": "AppleDev.yaml",
       "sha256": "048e3b3c79d8f683a4802652ea21f7a20175397b21bd32cea596bad3094f111e"
     },
@@ -426,8 +362,6 @@
       "rule_types": {
         "DOMAIN-SUFFIX": 174
       },
-      "clash_rule_count": 174,
-      "clash_dropped_rule_types": {},
       "file": "AppleFirmware.yaml",
       "sha256": "28b3fb2bba87427d196dd643fdedec6a6ea116df00626f6f0b4b1500e729e8a2"
     },
@@ -439,8 +373,6 @@
       "rule_types": {
         "DOMAIN-SUFFIX": 226
       },
-      "clash_rule_count": 226,
-      "clash_dropped_rule_types": {},
       "file": "AppleHardware.yaml",
       "sha256": "f57b8bbc7b29ea25af0909304cf97f946bc7aeafdce77c88142c6aa531efdd91"
     },
@@ -452,8 +384,6 @@
       "rule_types": {
         "DOMAIN": 4
       },
-      "clash_rule_count": 4,
-      "clash_dropped_rule_types": {},
       "file": "AppleID.yaml",
       "sha256": "b37e20f04b368b2a6949e237d721e7b4bb4318c36b414d64280fda7e58da660b"
     },
@@ -465,8 +395,6 @@
       "rule_types": {
         "DOMAIN-SUFFIX": 2
       },
-      "clash_rule_count": 2,
-      "clash_dropped_rule_types": {},
       "file": "AppleMail.yaml",
       "sha256": "84213fcca43b4af169e3e7580380de1d056a30b65dff74051291afa697b0911d"
     },
@@ -478,8 +406,6 @@
       "rule_types": {
         "DOMAIN-SUFFIX": 52
       },
-      "clash_rule_count": 52,
-      "clash_dropped_rule_types": {},
       "file": "AppleMedia.yaml",
       "sha256": "8ebaf1362bdea5ea0c1f60d985371f32b0ae6212c90ab2c52cdc8918f3672cf4"
     },
@@ -493,12 +419,8 @@
         "DOMAIN-SUFFIX": 3,
         "USER-AGENT": 1
       },
-      "clash_rule_count": 9,
-      "clash_dropped_rule_types": {
-        "USER-AGENT": 1
-      },
       "file": "AppleMusic.yaml",
-      "sha256": "bd9cd219784d7efc559ce330dbd9f31d0212965fc58e7641eda8f5709221f120"
+      "sha256": "76d418c4af9093eb9e2d8b91b71e7e28b3487b40a0bea9a54a48a001f4f423ed"
     },
     {
       "id": "applenews",
@@ -508,8 +430,6 @@
       "rule_types": {
         "DOMAIN": 2
       },
-      "clash_rule_count": 2,
-      "clash_dropped_rule_types": {},
       "file": "AppleNews.yaml",
       "sha256": "d6be72f6c375fa390511241a884654bcf9d2a823612855f64aac86f090d21e99"
     },
@@ -523,12 +443,8 @@
         "DOMAIN-SUFFIX": 12,
         "USER-AGENT": 5
       },
-      "clash_rule_count": 39,
-      "clash_dropped_rule_types": {
-        "USER-AGENT": 5
-      },
       "file": "AppleProxy.yaml",
-      "sha256": "3bbef23f6a0fc58dc7ccca8d23e877e76a8a489217726217819aedcc565b194e"
+      "sha256": "e79b1fea2ac71e5d5d90d0183a46fe3285290a9c24bbf226b7534cefd184ee6f"
     },
     {
       "id": "appletv",
@@ -540,12 +456,8 @@
         "DOMAIN-SUFFIX": 1,
         "USER-AGENT": 2
       },
-      "clash_rule_count": 7,
-      "clash_dropped_rule_types": {
-        "USER-AGENT": 2
-      },
       "file": "AppleTV.yaml",
-      "sha256": "2e08283e0f50c87be8d2ebcb427e49eb53530f5eb53097b89137e76b26fad0ec"
+      "sha256": "f1d5ab40ed3b74a6407f3990b4222cb3a8eb5628ea8448806344c88312e0810e"
     },
     {
       "id": "beats",
@@ -555,8 +467,6 @@
       "rule_types": {
         "DOMAIN-SUFFIX": 714
       },
-      "clash_rule_count": 714,
-      "clash_dropped_rule_types": {},
       "file": "Beats.yaml",
       "sha256": "d38298a3bd12ccf5a032d734c0d8749f95868c59a21f86778ba44a0f661a7deb"
     },
@@ -568,8 +478,6 @@
       "rule_types": {
         "DOMAIN-SUFFIX": 29
       },
-      "clash_rule_count": 29,
-      "clash_dropped_rule_types": {},
       "file": "Discord.yaml",
       "sha256": "1043a5f08458c038fb8ed6bc869ccaaa949a73fd7ea9c090458e0d1dce7675a3"
     },
@@ -582,8 +490,6 @@
         "DOMAIN": 12,
         "DOMAIN-SUFFIX": 5
       },
-      "clash_rule_count": 17,
-      "clash_dropped_rule_types": {},
       "file": "SteamCN.yaml",
       "sha256": "835f40015ca190ece8c48c001db8e31ae9b6e17b958fcaee8f96ed7485cf5d68"
     },
@@ -598,8 +504,6 @@
         "DOMAIN-SUFFIX": 54,
         "IP-CIDR": 12
       },
-      "clash_rule_count": 77,
-      "clash_dropped_rule_types": {},
       "file": "Steam.yaml",
       "sha256": "f0ebc7c8e1a051bcc54b6e8b5eea794d0baeaf9e32e92e7e19c52cbf831286e1"
     }
