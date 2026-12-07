@@ -528,7 +528,7 @@
         "DOMAIN-SUFFIX": 1420
       },
       "file": "GeoSite-Apple.list",
-      "sha256": "fd0588094cc4fe27f189f81d002275bbb24d6145a8d7d2fcd9d8ecf9fbb8b84f"
+      "sha256": "52cec3c29e2ba868e8f5d5adab799fb88c28efa9ade9b6b52c00a87bbe985640"
     },
     {
       "id": "geosite-category-games-cn",
@@ -540,7 +540,7 @@
         "DOMAIN-SUFFIX": 195
       },
       "file": "GeoSite-Category-Games-CN.list",
-      "sha256": "25e239b896dcfae5093d7d3af7c7e2fd6f7f7730de40dca2c2bfd6d7a2551114"
+      "sha256": "7e924d116d7337d18ff54c206c59ee94a1f90b7a5d5cc65f8a24b7e52021b9a0"
     },
     {
       "id": "geosite-category-ads-all",
@@ -552,7 +552,7 @@
         "DOMAIN-SUFFIX": 750
       },
       "file": "GeoSite-Category-Ads-All.list",
-      "sha256": "5b1b409aa25d8fdd48e3e358f841325795f7f4a864083f22088163840f36339d"
+      "sha256": "504e5a7d9aeaab78965cdfcdb421387d85358686c38ee8074440261212aa1139"
     },
     {
       "id": "geosite-gfw",
