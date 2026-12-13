@@ -812,10 +812,10 @@
         "DOMAIN": 253,
         "DOMAIN-SUFFIX": 1420
       },
-      "source_sha256": "7e9278a44de1b98e618d2ff757d82b9e836cd5e20135ebfd4d1b73b6f7ae7a36",
+      "source_sha256": "29d06c2841af85488472e9195ded8670d1dc70ccc33ba958af3e2be4cf92aff1",
       "surge": {
         "file": "surge/GeoSite-Apple.list",
-        "sha256": "e52bd182f9ae03bf3df6ff8b2b392ae6b3c59d9bf37565cb017a4ca7f09c3864"
+        "sha256": "d106013166641d1b3f0edea1d4b44e0ace0bb85d3356d2616df18efee5e61528"
       }
     },
     {
@@ -827,10 +827,10 @@
         "DOMAIN": 2,
         "DOMAIN-SUFFIX": 195
       },
-      "source_sha256": "c715b06e26923f4a2fe02205e6d9632a9280038a33c6b3a449b24ad1bb6e7dfa",
+      "source_sha256": "f14b2f95b7edb9ddeab82437ae5624155ff76d96374fecb22599c9298573d427",
       "surge": {
         "file": "surge/GeoSite-Category-Games-CN.list",
-        "sha256": "896af83a6108e0ec723f4f905c51a9f959d3c570ec05847d47144a870fca3f8a"
+        "sha256": "326b4549feb7166c814233242b93f373d5563941a5dcddb379100237619454ad"
       }
     },
     {
@@ -842,10 +842,10 @@
         "DOMAIN": 161,
         "DOMAIN-SUFFIX": 756
       },
-      "source_sha256": "884ef759da7f71a3e8c273f0fbfab85178884409795ac00480d32987ab41e8fd",
+      "source_sha256": "aa547495c8861b7b83f64d4273eee47a031e97aacd5989168907ea04cad3bc38",
       "surge": {
         "file": "surge/GeoSite-Category-Ads-All.list",
-        "sha256": "abed77a8e8c28068397409136fb6276538426eeea75ca79761d5cd2be4d40b85"
+        "sha256": "5af7ecca862282da516abba712e25ba4439f0890208a7ca6b0c6d96f223b1a17"
       }
     },
     {
