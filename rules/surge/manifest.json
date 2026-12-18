@@ -522,13 +522,13 @@
       "id": "geosite-apple",
       "name": "GeoSite Apple",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.list",
-      "source_rule_count": 1673,
+      "source_rule_count": 1675,
       "rule_types": {
-        "DOMAIN": 253,
+        "DOMAIN": 255,
         "DOMAIN-SUFFIX": 1420
       },
       "file": "GeoSite-Apple.list",
-      "sha256": "69e29631cc00a5b7ff7e9f47ac2094284319c2c860c894e3075da42b22c2ed4b"
+      "sha256": "3b8350bfbbbdc19a42615d863271e0a29200bf4e9b29808afe8ae7a04953ed6c"
     },
     {
       "id": "geosite-category-games-cn",
@@ -540,7 +540,7 @@
         "DOMAIN-SUFFIX": 195
       },
       "file": "GeoSite-Category-Games-CN.list",
-      "sha256": "af61cae99c7da5359e984de11618442150e03a4f383ef683275f9d0438f23f53"
+      "sha256": "00725f8f9f6229365443a7c0e8461b37791f0591e885cf667fb0919f7264719f"
     },
     {
       "id": "geosite-category-ads-all",
@@ -552,30 +552,30 @@
         "DOMAIN-SUFFIX": 755
       },
       "file": "GeoSite-Category-Ads-All.list",
-      "sha256": "b504a62f6362d18adc999eb922cc7fa249317bccaf189359a2605142134a80f1"
+      "sha256": "a25dd9b5b132fc194585592f5b1b09ecbb04f887e24b66a9954f1fb77ab0e36b"
     },
     {
       "id": "geosite-gfw",
       "name": "GeoSite GFW",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gfw.list",
-      "source_rule_count": 4470,
+      "source_rule_count": 4471,
       "rule_types": {
-        "DOMAIN-SUFFIX": 4470
+        "DOMAIN-SUFFIX": 4471
       },
       "file": "GeoSite-GFW.list",
-      "sha256": "12a7913d2b4a9343dd50b421f843a8641f25c578f1667feeb49e0578f000dbf5"
+      "sha256": "638edb74e018586a82237e6c3181e4a626e6456eec8c6fa93c3c1594db03b8e7"
     },
     {
       "id": "geosite-geolocation-not-cn",
       "name": "GeoSite Geolocation Not CN",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.list",
-      "source_rule_count": 27280,
+      "source_rule_count": 26810,
       "rule_types": {
-        "DOMAIN": 777,
-        "DOMAIN-SUFFIX": 26503
+        "DOMAIN": 254,
+        "DOMAIN-SUFFIX": 26556
       },
       "file": "GeoSite-Geolocation-Not-CN.list",
-      "sha256": "ecc521dfcd0a63cba61a51702913e7b7f0c54dce78a97116794e3ddbda6287d4"
+      "sha256": "022f74bf8e2539e6db757f544a1b7652d6eaa573df59ffb002691667321119e7"
     },
     {
       "id": "geosite-cn",
