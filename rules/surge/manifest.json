@@ -528,7 +528,7 @@
         "DOMAIN-SUFFIX": 1420
       },
       "file": "GeoSite-Apple.list",
-      "sha256": "3b8350bfbbbdc19a42615d863271e0a29200bf4e9b29808afe8ae7a04953ed6c"
+      "sha256": "54025fa62b17468394129a11cd45e76f4f021c9f2c7e04c040c64bdb66093db3"
     },
     {
       "id": "geosite-category-games-cn",
@@ -540,7 +540,7 @@
         "DOMAIN-SUFFIX": 195
       },
       "file": "GeoSite-Category-Games-CN.list",
-      "sha256": "00725f8f9f6229365443a7c0e8461b37791f0591e885cf667fb0919f7264719f"
+      "sha256": "53745b498492726f2092b910ecf8f00bd82a4a307724524680097de194430e22"
     },
     {
       "id": "geosite-category-ads-all",
@@ -552,30 +552,30 @@
         "DOMAIN-SUFFIX": 755
       },
       "file": "GeoSite-Category-Ads-All.list",
-      "sha256": "a25dd9b5b132fc194585592f5b1b09ecbb04f887e24b66a9954f1fb77ab0e36b"
+      "sha256": "4950aec777888be720b87ff56fea50dd617b7590a624c3fca552cf2b188b231c"
     },
     {
       "id": "geosite-gfw",
       "name": "GeoSite GFW",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gfw.list",
-      "source_rule_count": 4471,
+      "source_rule_count": 4474,
       "rule_types": {
-        "DOMAIN-SUFFIX": 4471
+        "DOMAIN-SUFFIX": 4474
       },
       "file": "GeoSite-GFW.list",
-      "sha256": "638edb74e018586a82237e6c3181e4a626e6456eec8c6fa93c3c1594db03b8e7"
+      "sha256": "69752db487375ffac16d46f3e6637b6c7bb8e8bd3ee834c199e9aa73733903b2"
     },
     {
       "id": "geosite-geolocation-not-cn",
       "name": "GeoSite Geolocation Not CN",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.list",
-      "source_rule_count": 26810,
+      "source_rule_count": 26811,
       "rule_types": {
         "DOMAIN": 254,
-        "DOMAIN-SUFFIX": 26556
+        "DOMAIN-SUFFIX": 26557
       },
       "file": "GeoSite-Geolocation-Not-CN.list",
-      "sha256": "022f74bf8e2539e6db757f544a1b7652d6eaa573df59ffb002691667321119e7"
+      "sha256": "f65991100adc699331bed23a2fda2a859146a99b462d86140863785d31cac0a6"
     },
     {
       "id": "geosite-cn",
