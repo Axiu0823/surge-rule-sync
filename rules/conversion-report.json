@@ -866,30 +866,30 @@
       "id": "geosite-geolocation-not-cn",
       "name": "GeoSite Geolocation Not CN",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.list",
-      "source_rule_count": 26942,
+      "source_rule_count": 26947,
       "rule_types": {
         "DOMAIN": 252,
-        "DOMAIN-SUFFIX": 26690
+        "DOMAIN-SUFFIX": 26695
       },
-      "source_sha256": "072d82ccbd540d4243e183d10083d27d112a419ec1728b8e8846ef507e6af7a1",
+      "source_sha256": "46e8b98fd670cf907619f584331c1c16fd6ae0166aded3b15514c2af3f988d9c",
       "surge": {
         "file": "surge/GeoSite-Geolocation-Not-CN.list",
-        "sha256": "2400a71a18e7f9711ded8d174ab5f4897f4d9172e6960358907b89da900e4a34"
+        "sha256": "be4f9db3ca150bc04984860d7ac0d77485f1ab2e1b4fd7cadb82375b12b98490"
       }
     },
     {
       "id": "geosite-cn",
       "name": "GeoSite CN",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.list",
-      "source_rule_count": 108733,
+      "source_rule_count": 108671,
       "rule_types": {
         "DOMAIN": 43,
-        "DOMAIN-SUFFIX": 108690
+        "DOMAIN-SUFFIX": 108628
       },
-      "source_sha256": "6a5ef1c478f261ceb67ee75586ce904f35ff6940702b535c8d2d5b2aab998f0d",
+      "source_sha256": "66eee01db8fc6e745be0ae2a68baaf0fdea6f6b5163e9d8992aae48be105a7d2",
       "surge": {
         "file": "surge/GeoSite-CN.list",
-        "sha256": "68c28a9f996990e993b38290732ea052cb32ebfba2be2c593511496e7c983a61"
+        "sha256": "0464da68af8320f149c99781f29be7cc3ecd04058fa4be78ff550e0917808302"
       }
     }
   ]
