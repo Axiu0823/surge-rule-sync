@@ -837,15 +837,15 @@
       "id": "geosite-category-ads-all",
       "name": "GeoSite Category Ads All",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.list",
-      "source_rule_count": 917,
+      "source_rule_count": 904,
       "rule_types": {
-        "DOMAIN": 162,
-        "DOMAIN-SUFFIX": 755
+        "DOMAIN": 163,
+        "DOMAIN-SUFFIX": 741
       },
-      "source_sha256": "ee41fca064ddc06032732b43f009610f7be0ccd870331026061731890c701af6",
+      "source_sha256": "fee91b5bfc3125ed474803a6cd635b4abeec7a7082e964d208c03d6559c55796",
       "surge": {
         "file": "surge/GeoSite-Category-Ads-All.list",
-        "sha256": "8ac2ba9d75cf7059384a8ff244aaaad606505c53c3bb2a9341ebbf1dde277682"
+        "sha256": "64828da65a2cf08a334ae37564245c186a3bfc015166a2d94176d53e2478ec8b"
       }
     },
     {
@@ -866,30 +866,30 @@
       "id": "geosite-geolocation-not-cn",
       "name": "GeoSite Geolocation Not CN",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.list",
-      "source_rule_count": 27002,
+      "source_rule_count": 27013,
       "rule_types": {
-        "DOMAIN": 253,
-        "DOMAIN-SUFFIX": 26749
+        "DOMAIN": 254,
+        "DOMAIN-SUFFIX": 26759
       },
-      "source_sha256": "0b593ed051b2805ab519478046e4c486550a8e77d71cc95b150dfe63870c3de0",
+      "source_sha256": "ee6790aa86594f6e1fb7bdb4f539ffaee1b3a25bc2d56a950de09f9ad58fa535",
       "surge": {
         "file": "surge/GeoSite-Geolocation-Not-CN.list",
-        "sha256": "9a3287e53c5f75d830a46e60d58db0405280cfa42b725b4a7ee532fd36ace3ce"
+        "sha256": "44bbecee92f27519adf6c95cb6d85ffeaa1f8928a8da9dc920502d45ef1d6314"
       }
     },
     {
       "id": "geosite-cn",
       "name": "GeoSite CN",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.list",
-      "source_rule_count": 108671,
+      "source_rule_count": 108686,
       "rule_types": {
         "DOMAIN": 43,
-        "DOMAIN-SUFFIX": 108628
+        "DOMAIN-SUFFIX": 108643
       },
-      "source_sha256": "66eee01db8fc6e745be0ae2a68baaf0fdea6f6b5163e9d8992aae48be105a7d2",
+      "source_sha256": "5a2c20a89f707801122e17b77ac23136d2437d88914f6dd5f669b6a7009703a8",
       "surge": {
         "file": "surge/GeoSite-CN.list",
-        "sha256": "0464da68af8320f149c99781f29be7cc3ecd04058fa4be78ff550e0917808302"
+        "sha256": "e7c1835354f6000e70e87def5a086bcd78a4cc85540352e7ca5fbe8db31ddb07"
       }
     }
   ]
