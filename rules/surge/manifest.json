@@ -546,13 +546,13 @@
       "id": "geosite-category-ads-all",
       "name": "GeoSite Category Ads All",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.list",
-      "source_rule_count": 904,
+      "source_rule_count": 905,
       "rule_types": {
         "DOMAIN": 163,
-        "DOMAIN-SUFFIX": 741
+        "DOMAIN-SUFFIX": 742
       },
       "file": "GeoSite-Category-Ads-All.list",
-      "sha256": "64828da65a2cf08a334ae37564245c186a3bfc015166a2d94176d53e2478ec8b"
+      "sha256": "28d52cd0eb4b8d1d47df96dd2779301120f5ce5303d9682843d6a3dcfd7b2e22"
     },
     {
       "id": "geosite-gfw",
@@ -569,13 +569,13 @@
       "id": "geosite-geolocation-not-cn",
       "name": "GeoSite Geolocation Not CN",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.list",
-      "source_rule_count": 27013,
+      "source_rule_count": 27020,
       "rule_types": {
         "DOMAIN": 254,
-        "DOMAIN-SUFFIX": 26759
+        "DOMAIN-SUFFIX": 26766
       },
       "file": "GeoSite-Geolocation-Not-CN.list",
-      "sha256": "44bbecee92f27519adf6c95cb6d85ffeaa1f8928a8da9dc920502d45ef1d6314"
+      "sha256": "1d53f75ec46e44cf125f30b0e87c8c3e8638c6b6657fac35b1975e7a63279284"
     },
     {
       "id": "geosite-cn",
