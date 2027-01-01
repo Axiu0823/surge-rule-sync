@@ -534,13 +534,13 @@
       "id": "geosite-category-games-cn",
       "name": "GeoSite Category Games CN",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games-cn.list",
-      "source_rule_count": 312,
+      "source_rule_count": 314,
       "rule_types": {
         "DOMAIN": 2,
-        "DOMAIN-SUFFIX": 310
+        "DOMAIN-SUFFIX": 312
       },
       "file": "GeoSite-Category-Games-CN.list",
-      "sha256": "2f8892e135bf705b16fb3052485f71d1722ce7d1f52ef5e95885053e50cfbfad"
+      "sha256": "99cbb94d8697cab207d1b9244bde87f6319a15866136441471f282e42fdb730c"
     },
     {
       "id": "geosite-category-ads-all",
@@ -581,13 +581,13 @@
       "id": "geosite-cn",
       "name": "GeoSite CN",
       "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.list",
-      "source_rule_count": 108686,
+      "source_rule_count": 108733,
       "rule_types": {
         "DOMAIN": 43,
-        "DOMAIN-SUFFIX": 108643
+        "DOMAIN-SUFFIX": 108690
       },
       "file": "GeoSite-CN.list",
-      "sha256": "e7c1835354f6000e70e87def5a086bcd78a4cc85540352e7ca5fbe8db31ddb07"
+      "sha256": "7f6215822758051dc1af934183176848a4c3e67cb16f42fe2aec0263690bfcdc"
     }
   ]
 }
